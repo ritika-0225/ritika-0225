@@ -16,12 +16,21 @@
 
 ## 👩‍💻 About Me
 
-I enjoy turning raw data into clear insights and building models that solve real problems. I'm currently pursuing my MCA and growing as a data professional, with hands-on experience across data analysis, machine learning, development and business roles.
+I'm an **MCA student and BCA graduate (CGPA 9.36/10)** who loves turning raw data into clear insights and building models that solve real problems.
 
+My work covers the full data workflow: cleaning messy data, exploring it, engineering features, training models and presenting the results through visualizations and dashboards. Along the way I've also built web applications and worked in business roles, which helps me understand the problem behind the data as well as the code.
+
+**What I do**
+- 🧹 Data cleaning, EDA and visualization with Python, Pandas and Power BI
+- 🤖 Building and evaluating ML models (Random Forest, XGBoost, Logistic Regression)
+- ⚖️ Handling imbalanced data and tuning models for better performance
+- 🛠️ Building applications with Java, Spring Boot, MySQL and JavaScript
+
+**Right now**
 - 🎓 Pursuing **MCA** (2026–2028) at Indira College of Engineering & Management, SPPU
-- 📊 Focused on **data cleaning, EDA, feature engineering and model evaluation**
-- 🔭 Currently building **Exam Preparation Intelligence** (Python)
-- 💼 Previously: **Data & AI Intern** and **Business Development Intern**
+- 🎯 Looking for **data analytics and machine learning** opportunities
+
+**Experience:** Data & AI Intern · Business Development Intern
 
 ---
 
