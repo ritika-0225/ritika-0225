@@ -94,7 +94,7 @@ A payroll and attendance management application.
 `Java` `Spring Boot` `MySQL`
 
 ### 🌐 [Personal Portfolio](https://ritika-0225.github.io/ritika-patil-portfolio/)
-My personal portfolio website showcasing my work and skills.
+My personal portfolio website showcasing my work and skills. [View live →](https://ritika-0225.github.io/ritika-patil-portfolio/)
 
 `HTML` `CSS`
 
